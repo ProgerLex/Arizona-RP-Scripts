@@ -8,7 +8,7 @@
 
 | Название | Описание | Версия | Скачать |
 | :--- | :--- | :---: | :--- |
-| [CrouchRP](https://github.com/ProgerLex/Arizona-RP-Scripts/blob/main/CrouchRP.lua) | Автоматические случайные `/me`-отыгровки базовых движений, прыжков, ударов и получения урона | `v1.0` | [CrouchRP_Installer.exe](https://github.com/ProgerLex/Arizona-RP-Scripts/releases/tag/CrouchRP1.0) |
+| [CrouchRP](https://github.com/ProgerLex/Arizona-RP-Scripts/blob/main/CrouchRP.lua) | Автоматические случайные `/me`-отыгровки базовых движений, прыжков, ударов и получения урона | `v1.0` | [CrouchRP.exe](https://github.com/ProgerLex/Arizona-RP-Scripts/releases/tag/CrouchRP1.0) |
 
 ## Исходный код
 
